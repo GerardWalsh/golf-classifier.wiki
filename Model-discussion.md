@@ -10,10 +10,11 @@ A simple model was used as an initial trial, which overfitted the training set (
 ResNet50 was chosen as it can represent complex functions due to it's depth and can effectively do so due skip connections. Training ResNet50 by using weights trained on Imagenet as initialization, we achieve 98% on the training set, 90% on the dev set and 89% on the testing set. We thus are overfitting and have a variance issue. Transfer learning ("freezing" the feature extractor backbone, ResNet50) was also investigated as a way to mitigate overfitting (due to having to learn less paramaters, mostly those in our FC layer) but was unsuccessful. A simpler model was thus investigated. 
 
 ## Complex model - VGG16
-A simpler CNN architecture was investigated such that less parameters needed to be learnt. Transfer learning with VGG16 yielded 85% on the test/validation set and 84% on the test set - somewhat short of ResNet. Training VGG by using the weights learnt on Imagenet yielded 95% on the training set and 85% on the validation/dev set - an inferior result to using ResNet. 
+A simpler CNN architecture was investigated such that less parameters needed to be learnt. Transfer learning with VGG16 yielded 85% on the test/validation set and 84% on the test set - somewhat short of ResNet. Training VGG by using weights learnt on Imagenet as initialization yielded 93% on the training set and 91% on the validation/dev set - this looks promising as 90.5% was achieved on the test set (1.5% higher than ResNet). Development will continue on VGG16. 
 
 
 ### TODO
-1. Add more regularization to decrease variance/overfitting issue.  
+1. Increase accuracy on training set to ~95%. 
+2. Add more regularization to decrease variance/overfitting issue with VGG. 
 
 
