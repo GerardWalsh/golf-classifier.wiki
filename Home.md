@@ -1,1 +1,1 @@
-Welcome to the golf-classifier wiki!
+Head over to the [dataset](https://github.com/GerardWalsh/golf-classifier/wiki/Dataset-discussion) discussion or [model](https://github.com/GerardWalsh/golf-classifier/wiki/Model-discussion) discussion for further insight into the problem being solved. 
