@@ -13,4 +13,4 @@ An investigation that needs to be made is what the count of car colors are per c
 Classes are relatively balanced with a count of 60, 68, 83, 89 for Golf 5, 7.5, 7 and 6 respectively. Golf 7 and 7.5 could be concatenated into one class. 
 
 ## Car location
-We can see in the above image of the Golf 7.5, another car is present in the background. This may be could make the classification task convoluted, and a detection problem might be more suitable. 
+We can see in the above image of the Golf 7.5, another car is present in the background. This could make the classification task convoluted, and a detection problem might be more suitable for the given dataset. 
