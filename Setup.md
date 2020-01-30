@@ -14,7 +14,7 @@
 $ (venv) pip install --upgrade tensorflow-gpu
 ```
 
-If the above GPU toolkits did not install successfully, try the instructions at https://www.tensorflow.org/install/gpu.
+If the above GPU toolkits did not install successfully, try the instructions at https://www.tensorflow.org/install/gpu. Alternatively, save yourself some time and use a suitable Docker image for the task. Check out [this](https://github.com/ufoym/deepo) repo.
 
 ## CPU
 
